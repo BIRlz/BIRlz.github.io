@@ -1,0 +1,32 @@
+index.html
+  s_d564aac81af0e1::t_d45a695bd10f1d 6-7,15-16,29-32,663,665,682,693,720-721,723-724,726,728,763-766,768-773,841,843-847,929-932,935,993
+  s_d564aac81af0e1::t_f68ff115afaaf4 722,767
+  s_d564aac81af0e1::t_fd6410f4c4bcd7 961
+  s_d564aac81af0e1::t_fc165ac7baa7bf 751-753
+  s_d564aac81af0e1::t_b9a44bc3107de4 680-681,691-692,985
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81e00278d0d262270cbf05e0bb8ee3ed89062eeb",
+  "prompts": {},
+  "sessions": {
+    "s_d564aac81af0e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f64f7-4645-7ee0-9f93-6b5cf2ccb0ac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李卓 <byebir.lz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_93fca85a84b587": 15,
+    "t_b9a44bc3107de4": 11,
+    "t_d45a695bd10f1d": 11,
+    "t_e2181d13978830": 13,
+    "t_f68ff115afaaf4": 14,
+    "t_fc165ac7baa7bf": 16,
+    "t_fd6410f4c4bcd7": 12
+  }
+}
