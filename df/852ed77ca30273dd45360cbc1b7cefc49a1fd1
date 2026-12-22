@@ -1,0 +1,22 @@
+index.html
+  s_d564aac81af0e1::t_323561d416a728 956-959
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "df852ed77ca30273dd45360cbc1b7cefc49a1fd1",
+  "prompts": {},
+  "sessions": {
+    "s_d564aac81af0e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f64f7-4645-7ee0-9f93-6b5cf2ccb0ac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李卓 <byebir.lz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_323561d416a728": 21
+  }
+}
